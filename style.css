@@ -1,0 +1,45 @@
+body {
+    transition: background 0.8s ease;
+    background-size: cover;
+    background-position: center;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.weather-card {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.9);
+    transition: all 0.6s ease;
+}
+
+#tempText {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+#emoji {
+    font-size: 3rem;
+}
+
+/* Weather Themes */
+.freezing {
+    background-image: url("https://images.unsplash.com/photo-1482192596544-9eb780fc7f66?auto=format&fit=crop&w=1600&q=80");
+}
+
+.cold {
+    background-image: url("https://images.unsplash.com/photo-1519681393784-d120267933ba");
+}
+
+.pleasant {
+    background-image: url("https://images.unsplash.com/photo-1501973801540-537f08ccae7b");
+}
+
+.hot {
+    background-image: url("https://images.unsplash.com/photo-1504384308090-c894fdcc538d");
+}
+
+.extreme {
+    background-image: url("https://images.unsplash.com/photo-1549880338-65ddcdfd017b");
+}
+

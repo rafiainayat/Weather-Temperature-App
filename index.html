@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Temperature Weather App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+     <link rel="icon" type="png" href="W.T.image.png">
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="png" href="https://www.flaticon.com/free-icon/disaster_4643191">
+</head>
+<body>
+
+<div class="container d-flex justify-content-center align-items-center min-vh-100">
+    <div class="weather-card text-center p-4 shadow-lg">
+        <h2 class="mb-3">🌍 Weather Temperature App</h2>
+
+        <input type="number" id="tempInput" class="form-control mb-3"
+               placeholder="Enter temperature (-18 to 56 °C)">
+
+        <button class="btn btn-primary w-100 mb-3" onclick="checkWeather()">
+            Check Weather
+        </button>
+
+        <div id="result">
+            <h1 id="tempText">-- °C</h1>
+            <p id="message">Enter a temperature</p>
+            <span id="emoji">🌡️</span>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
